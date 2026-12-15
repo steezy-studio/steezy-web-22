@@ -412,7 +412,11 @@ const data = {
     allProjects: "all projects",
     backToProjects: "Back to projects",
     tellUsYourStory: "Tell us\nyour story!",
-    cookiesConsent: { message: "We use cookies", button: "OK" },
+    cookiesConsent: {
+      message: "We use cookies",
+      link: "Privacy policy",
+      button: "OK",
+    },
   },
   navData: [
     {
