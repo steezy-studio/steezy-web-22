@@ -3,6 +3,7 @@ import { useCookies } from "react-cookie";
 import strings from "../../data/strings";
 import { cookiesConsts, cookiesSettings } from "../../helpers/consts";
 import { CursorContext } from "../Cursor/CursorProvider";
+import Link from "../Link/Link";
 import { Micro } from "../Typo/Micro";
 import {
   CookiesButton,
@@ -25,7 +26,10 @@ const CookiesConsent = ({}: CookiesConsentProps) => {
   return (
     <StyledCookiesConsent>
       <CookiesConsentMessage>
-        <Micro>{cookiesStrings.message}</Micro>
+        <Micro>
+          {cookiesStrings.message}.{" "}
+          <Link href={"/privacy-policy"}>{cookiesStrings.link}</Link>
+        </Micro>
       </CookiesConsentMessage>
       <CookiesButton
         onClick={() =>
